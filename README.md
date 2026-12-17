@@ -61,3 +61,7 @@ El mod está diseñado para **19.3:9** y **solo se ha probado en un Galaxy S22 U
 **Otras marcas:** Xiaomi 13, 14 y 15; POCO F5, F6 y F7; OnePlus 11, 12 y 13; Google Pixel 7, 8 y 9; algunos modelos de Motorola, Realme y RedMagic.
 
 Estos modelos tienen proporciones cercanas a 19.3:9. El rendimiento y la compatibilidad del emulador dependen de cada dispositivo. Si lo pruebas en otro teléfono, cuéntalo en Issues para actualizar esta lista con datos reales.
+
+## ¿Funciona en Eden?
+
+Muy probablemente sí, pero **no está probado**: lo confirmado es Peanuts Native en Galaxy S22 Ultra. El mod es un `.pchtxt` estándar con estructura `exefs/`, el formato que Eden (fork de Yuzu) usa para sus mods, y parchea el ejecutable del juego, no el emulador. En Eden se instalaría extrayendo la carpeta del mod en `load/010051F0207B2000/` y poniendo **Aspect Ratio → Stretch to Window**, con el juego en 1.0.4. Si lo pruebas en Eden, cuéntalo en Issues para confirmarlo.
