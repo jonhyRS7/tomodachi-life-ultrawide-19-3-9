@@ -10,7 +10,7 @@ El juego se dibuja a pantalla completa sin deformar: la isla y los interiores se
 
 ![Isla](screenshots/isla.jpg)
 
-![Casa](screenshots/casa.jpg)
+![Isla de día](screenshots/isla-dia.jpg)
 
 ![Tarjeta de Mii](screenshots/mii.jpg)
 
