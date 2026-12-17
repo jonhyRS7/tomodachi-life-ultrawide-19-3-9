@@ -31,7 +31,7 @@ El juego se dibuja a pantalla completa sin deformar: la isla y los interiores se
 
 ## Compatibilidad por relación de aspecto
 
-El mod está diseñado para **19.3:9** y **solo se ha probado en un Galaxy S22 Ultra**. La compatibilidad en otros dispositivos depende principalmente de la proporción de la pantalla, del emulador y de la versión del juego. La siguiente tabla es una estimación para animarte a probarlo, no una garantía:
+El mod está diseñado para **19.3:9** y **solo se ha probado en un Galaxy S22 Ultra**. La compatibilidad en otros dispositivos depende principalmente de la proporción de la pantalla, del emulador y de la versión del juego. La siguiente tabla es una estimación, no una garantía:
 
 | Relación de aspecto | Compatibilidad estimada |
 |---|---|
