@@ -28,3 +28,26 @@ El juego se dibuja a pantalla completa sin deformar: la isla y los interiores se
 
 - Mod ultrawide original: [Fl4sh_#9174](https://github.com/Fl4sh9174) — [Ko-fi](https://Ko-fi.com/Fl4sh9174)
 - Port a 1.0.4 y adaptación 19.3:9: Hugo / Jonhy, con iteraciones v4–v16 probadas en dispositivo.
+
+## Compatibilidad por relación de aspecto
+
+El mod está diseñado para **19.3:9** y **solo se ha probado en un Galaxy S22 Ultra**. La compatibilidad en otros dispositivos depende principalmente de la proporción de la pantalla, del emulador y de la versión del juego. La siguiente tabla es una estimación para animarte a probarlo, no una garantía:
+
+| Relación de aspecto | Compatibilidad estimada |
+|---|---|
+| 19.3:9 | 🟢 Ideal |
+| 19.5:9 | 🟢 Muy buena |
+| 19:9 | 🟢 Muy buena |
+| 20:9 | 🟡 Ligera deformación horizontal |
+| 18.5:9 | 🟡 Ligera compresión horizontal |
+| 21:9 | 🟠 Deformación más evidente |
+| 16:9 | 🔴 No recomendado |
+| 16:10 (tablets) | 🔴 No recomendado |
+
+### Celulares potencialmente compatibles
+
+**Samsung:** Galaxy S22 / S22+ / S22 Ultra, S23 / S23+ / S23 Ultra, S24 / S24+ / S24 Ultra, S25 / S25+ / S25 Ultra.
+
+**Otras marcas:** Xiaomi 13, 14 y 15; POCO F5, F6 y F7; OnePlus 11, 12 y 13; Google Pixel 7, 8 y 9; algunos modelos de Motorola, Realme y RedMagic.
+
+Estos modelos tienen proporciones cercanas a 19.3:9. El rendimiento y la compatibilidad del emulador dependen de cada dispositivo. Si lo pruebas en otro teléfono, cuéntalo en Issues para actualizar esta lista con datos reales.
