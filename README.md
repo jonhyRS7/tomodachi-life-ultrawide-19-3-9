@@ -4,6 +4,16 @@ Mod ultrawide para **Tomodachi Life: Living the Dream 1.0.4** en **Peanuts Nativ
 
 El juego se dibuja a pantalla completa sin deformar: la isla y los interiores se ensanchan de verdad, la interfaz queda centrada con sus proporciones normales, los fondos y menús llegan a los bordes y el marco de foto cubre toda la pantalla.
 
+## Capturas (Galaxy S22 Ultra, v16)
+
+![Menú principal](screenshots/menu.jpg)
+
+![Isla](screenshots/isla.jpg)
+
+![Casa](screenshots/casa.jpg)
+
+![Tarjeta de Mii](screenshots/mii.jpg)
+
 ## Requisitos
 
 - Tomodachi Life: Living the Dream **1.0.4** (Title ID `010051F0207B2000`)
